@@ -4,9 +4,9 @@ pipeline {
     stages {
 
         stage('Checkout from GitHub') {
+
             steps {
-                git branch: 'master',
-                    url: 'https://github.com/laxmi916/node-k8s-app.git'
+                git brangit remote -v
             }
         }
 
@@ -27,7 +27,7 @@ pipeline {
 
         stage('Push Docker Image') {
             steps {
-                sh 'docker push laxmi916/my-k8s-app:${BUILD_NUMBER}'
+                sh 'docker push harish93814/my-k8s-app:${BUILD_NUMBER}'
             }
         }
 
